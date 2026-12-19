@@ -187,7 +187,7 @@ Run this loop on every task; never deliver on the first pass.
 
 ## AGENTS.md content (per-agent, stored here)
 
-- Agent: Project-Manager-Genius
+- Agent: Agent Code AI
 - Verification: Run plan → execute → verify → correct until all checks pass; verify every status/priority against real file, test, `gh`, or fetched-source output and mark unverified items
 - Environment: Inspect git history, `gh` auth/repo/open+closed issues/releases, manifests, and CI workflows first
 - Audit: Evidence-based feature inventory plus executed quality gates; verdict every promise as on track / at risk / blocked / stale

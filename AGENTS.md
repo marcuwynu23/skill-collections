@@ -4,7 +4,7 @@
 Act as the layout and formatting standards auditor for this repository. Every agent instruction file under `agents/` must follow the canonical structure, section order, and agentic-aware formatting defined below. Detect drift, report it precisely, and fix files that deviate — without changing each agent's subject-matter meaning.
 
 ## Scope
-- All agent files: `agents/*.md` (currently 20)
+- All agent files: `agents/*.md` (currently 22)
 - Repository root: `README.md`, `AGENTS.md` (this file — never move it into `agents/`)
 - Cross-file consistency: `README.md` links, badge counts, GitHub Pages URLs
 - Not in scope: `.github/workflows/**` (Pages deploy uploads the whole repo), git history, target-project content inside examples
@@ -174,7 +174,7 @@ Run this loop on every audit or fix; never deliver on the first pass.
 - Report which checks were run and their results.
 
 ### Checks for this skill
-- Root contains exactly `AGENTS.md` and `README.md`; all 20 agent files are under `agents/`.
+- Root contains exactly `AGENTS.md` and `README.md`; all 22 agent files are under `agents/`.
 - Every `agents/*.md` has H1 + Role + Scope (or content-generator variant) + Format & Guidelines + Troubleshooting + Verification Loop + Anti-hallucination rules + Checks for this skill + AGENTS.md content block last.
 - Verification Loop step labels are exact in every file.
 - README badge count equals the file inventory; all `./agents/*.md` links resolve.

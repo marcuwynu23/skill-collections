@@ -4,7 +4,7 @@
     
   <p><strong> Reusable AI agent instruction files for content generation and expert guidance.</strong></p>
 
-<a href="#overview"><img src="https://img.shields.io/badge/agents-20-informational" alt="Agents: 20"></a>
+<a href="#overview"><img src="https://img.shields.io/badge/agents-22-informational" alt="Agents: 22"></a>
 <img src="https://img.shields.io/badge/hosting-GitHub%20Pages-222" alt="Hosting: GitHub Pages">
 <img src="https://img.shields.io/badge/config-AGENTS.md-2ea44f" alt="Config: AGENTS.md">
 
@@ -55,6 +55,7 @@ flowchart TD
     B --> B1[article-maker]
     B --> B2[case-study-maker]
     B --> B3[cheatsheet-maker]
+    B --> B4[poc-readme-maker]
 
     C --> C1[ansible, terraform, crossplane]
     C --> C2[git, issue-ticket-gh]
@@ -65,8 +66,9 @@ flowchart TD
     C --> C7[genius-hacker]
 
     P --> P1[project-manager-genius]
+    P --> P2[project-aware-agent-maker]
 
-    B1 & B2 & B3 & C1 & C2 & C3 & C4 & C5 & C6 & C7 & P1 --> D[AGENTS.md in target project]
+    B1 & B2 & B3 & B4 & C1 & C2 & C3 & C4 & C5 & C6 & C7 & P1 & P2 --> D[AGENTS.md in target project]
     D --> E[AI coding tool applies instructions]
 
     style A fill:#2ea44f,color:#fff
@@ -81,6 +83,7 @@ flowchart TD
 - [article-maker](./agents/article-maker.md)
 - [case-study-maker](./agents/case-study-maker.md)
 - [cheatsheet-maker](./agents/cheatsheet-maker.md)
+- [poc-readme-maker](./agents/poc-readme-maker.md) — clean, simple-worded `README.md` for PoC/experiment repos (single Objectives area, References, verified Environment/Procedures)
 
 ### Infrastructure Experts
 
@@ -97,6 +100,7 @@ flowchart TD
 ### Project Planning Experts
 
 - [project-manager-genius](./agents/project-manager-genius.md) — codebase audits, comparable-project research, evidence-based `ROADMAP.md`, `gh` issue triage and prioritization, and GitHub Projects board discovery/sync
+- [project-aware-agent-maker](./agents/project-aware-agent-maker.md) — analyzes a project's status, stack, planning docs (`PLAN.md`, `ROADMAP.md`), `gh` issues, and Actions CI/CD, then writes a strict testing/loop-engineering `AGENTS.md` — commits only via a confirmed per-file plan and watches pushes until green
 
 ### Language Experts
 
