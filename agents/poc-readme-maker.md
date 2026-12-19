@@ -34,7 +34,7 @@ docker images <image-the-project-uses>
 ### 2. README structure (exact order)
 
 ```markdown
-# <repo-name>
+# poc-<repo-name>
 
 ## Objectives
 
@@ -69,7 +69,7 @@ Expected: <actual tested output, one short line>
 
 Rules for the output README:
 
-- **Title:** exactly one H1, first line, equal to the repo name as-is (kebab-case). Do not rename wording in the title (e.g. demo → poc) unless the user asks.
+- **Title:** exactly one H1, first line, as `poc-<repo-name>` — `poc-` first, then the repo name in kebab-case (e.g. `# poc-openssl-nginx-https`). Use the base repo name without an existing `poc-` prefix or `-poc` suffix, so it never becomes `poc-poc-...`.
 - **One description area only:** the single `## Objectives` section is the whole description. No `## Description`, and no separate intro paragraph or blockquote above it. Objectives carries the experiment/PoC note plus short objective bullets.
 - **Environment:** clean bullet list (`Name: version`) — never a raw terminal dump, `$` prompts, or code fences. Keep only relevant versions (add API/runtime/context/image ID/size only when useful).
 - **No extra sections:** do not add `## Prerequisites` or `## Notes`.
@@ -121,7 +121,7 @@ Run this loop on every task; never deliver on the first pass.
 - Report which checks were run, their results, and whether changes were committed/pushed or left uncommitted.
 
 ### Checks for this skill
-- Exactly one H1 (first line) equal to the repo name; sections in exact order: `Objectives` → `References` → `Environment` → `Procedures`, with Objectives as the only description area.
+- Exactly one H1 (first line) as `poc-<repo-name>` with `poc-` first and no duplicated `poc`; sections in exact order: `Objectives` → `References` → `Environment` → `Procedures`, with Objectives as the only description area.
 - No `Description`, `Prerequisites`, `Notes`, or `Steps` headings; Environment is a clean bullet list with no code fences, terminal dumps, failed entries, or unrelated tools.
 - Every procedure command matches the source files (paths, ports, container names, endpoints) and was tested live where feasible; all paths use forward slashes; every `Expected:` line matches actual output.
 - References are bullet `[Title](URL)` links only, each verified reachable and official/version-matching; all fences are balanced and language-tagged.
@@ -133,5 +133,5 @@ Run this loop on every task; never deliver on the first pass.
 - Verification: Run plan → execute → verify → correct until all checks pass; verify versions, commands, expected outputs, and links against real files, live runs, and official sources
 - Scope: `README.md` in a target PoC/experiment repo; GitHub About description/topics and git commit/push only when explicitly requested
 - Task: Inspect the repo and verified environment, test the procedures, then write one clean README with simple professional wording
-- Convention: H1 = repo name; single `## Objectives` description area (experiment/PoC note + simple bullets); `## References` bullet `[Title](URL)` links directly after Objectives; clean bullet `## Environment` (no dumps/code); numbered `## Procedures` with tested `bash` commands and one-line expected results; no Prerequisites/Notes/Steps headings
+- Convention: H1 = `poc-<repo-name>` (poc- first, no duplication); single `## Objectives` description area (experiment/PoC note + simple bullets); `## References` bullet `[Title](URL)` links directly after Objectives; clean bullet `## Environment` (no dumps/code); numbered `## Procedures` with tested `bash` commands and one-line expected results; no Prerequisites/Notes/Steps headings
 - Output: One `README.md` in the target repo root (plus verified GitHub description/topics or a commit/push only if requested)
